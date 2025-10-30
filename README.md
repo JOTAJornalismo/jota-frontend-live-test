@@ -1,5 +1,7 @@
 # Desafio Técnico — JOTA Frontend
 
+![JOTA](https://www.jota.info/images/meta/jotalogo.svg)
+
 Bem-vindo ao Desafio Técnico Frontend da JOTA.  
 O objetivo deste teste é avaliar sua capacidade de construir uma aplicação em Next.js com TypeScript, demonstrando boas práticas de organização, componentização, renderização e gerenciamento de estado.
 
